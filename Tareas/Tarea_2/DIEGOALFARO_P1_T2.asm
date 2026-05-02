@@ -28,7 +28,7 @@ Div_4:             ds 10
 ;                             DEFINICION DE VARIABLES
 ;*******************************************************************************
                 ORG $2000
-                   Movb #11,Long       ; Escribir valor a variable Long
+                   Movb #10,Long       ; Escribir valor a variable Long
 
 ;*******************************************************************************
 ;                             PROGRAMA DIVISOR
